@@ -19,11 +19,8 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: '首页', link: '/' },
-      // { text: '前端', link: '/frontend' },
       {
         text: '后端', items: [
-          // { text: 'Kafka', link: '/backend/kafka/kafka' },
-          // { text: 'Redis', link: '/backend/redis/redis' },
           { text: '帆软代理', link: '/middleware/finereport' }
         ]
       },
@@ -34,13 +31,12 @@ export default defineConfig({
       },
       {
         text: '网络', items: [
-          { text: 'DNS', link: '/network/dns' },        
+          { text: 'DNS', link: '/network/dns' },
         ]
       },
       {
         text: '安全', items: [
-          { text: '证书', link: '/security/certification' },     
-          { text: 'OPENSSL', link: '/security/openssl' },
+          { text: '证书', link: '/security/certification' },
         ]
       },
       {
@@ -162,13 +158,14 @@ export default defineConfig({
           items: [
             { text: '煤炭分析', link: '/investment/collection/coal/index.md' },
             { text: '长协价', link: '/investment/collection/coal/changxiejia.md' },
-          ]}],
+          ]
+        }],
       '/investment/网格交易': [
         {
           text: '网格交易',
           items: [
             { text: '网格交易', link: '/investment/网格交易' },
-             { text: 'APP设置网格交易', link: '/investment/网格交易/券商APP设置网格交易' },
+            { text: 'APP设置网格交易', link: '/investment/网格交易/券商APP设置网格交易' },
             { text: '恒生科技', link: '/investment/网格交易/恒生科技' },
             { text: '医疗器械ETF', link: '/investment/网格交易/医疗器械ETF' },
             { text: '云铝股份', link: '/investment/网格交易/云铝股份' },
