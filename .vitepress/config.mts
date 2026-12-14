@@ -171,6 +171,7 @@ export default defineConfig({
              { text: 'APP设置网格交易', link: '/investment/网格交易/券商APP设置网格交易' },
             { text: '恒生科技', link: '/investment/网格交易/恒生科技' },
             { text: '医疗器械ETF', link: '/investment/网格交易/医疗器械ETF' },
+            { text: '云铝股份', link: '/investment/网格交易/云铝股份' },
           ]
         }
       ],
